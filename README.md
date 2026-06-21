@@ -166,7 +166,6 @@ psql -d ddx_db -f sql/01_ddl.sql
 psql -d ddx_db -f sql/02_data.sql
 ```
 
-Все скрипты протестированы на PostgreSQL 16.
 
 ## Стек
 
